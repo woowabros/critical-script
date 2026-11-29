@@ -95,7 +95,7 @@ export const homeQuery = queryOptions({
 | 앱 시작 시점의 `queryClient.query` | 사용하지 않음 | `staleTime`을 설정해 사용 |
 
 - **`useSuspenseQuery`**: 빌드 시점이나 서버에서 렌더링하는 컴포넌트에 쓰면 오류가 발생합니다. `useQuery`와 달리 렌더링하는 동안 `queryFn`을 실행하는데, 그곳에는 넘겨받을 요청이 없고 `/api/home`과 같은 상대 URL은 요청할 수 없기 때문입니다. React는 오류를 보고한 뒤 해당 컴포넌트를 클라이언트 사이드에서 대신 렌더링합니다.
-- **앱 시작 시점의 `queryClient.query`**: 빌드 시점이나 서버에서 렌더링한 컴포넌트에 쓰면 하이드레이션 불일치 오류가 발생할 수 있습니다. React가 하이드레이션하기 전에 캐시가 채워지면 첫 클라이언트 렌더링이 서버 HTML과 달라지기 때문입니다. 클라이언트 사이드에서만 렌더링하는 컴포넌트는 마운트될 때 데이터가 훅의 `staleTime`보다 오래됐으면 요청을 한 번 더 보냅니다. `useQuery`의 기본값은 0입니다.
+- **앱 시작 시점의 `queryClient.query`**: 빌드 시점이나 서버에서 렌더링한 컴포넌트에 쓰면 하이드레이션 불일치 오류가 발생할 수 있습니다. React가 하이드레이션하기 전에 캐시가 채워지면 첫 클라이언트 렌더링이 서버 HTML과 달라지기 때문입니다. 클라이언트 사이드에서만 렌더링하는 컴포넌트는 마운트될 때 데이터가 훅의 `staleTime`보다 오래됐으면 요청을 한 번 더 보냅니다. `useQuery`의 기본값은 0입니다. `queryClient.query`는 TanStack Query 5.102에서 추가됐습니다. 이전 버전에서는 `prefetchQuery`를 사용하세요.
 - **React 19의 `useSuspenseQuery`**: React 19는 [`<Suspense>`](https://react.dev/reference/react/Suspense#caveats)의 폴백을 표시한 뒤 300ms 동안 내용 표시를 미룰 수 있습니다. 그래서 응답이 이미 도착해 있어도 `useQuery`보다 늦게 표시될 수 있습니다.
 
 ## SWR

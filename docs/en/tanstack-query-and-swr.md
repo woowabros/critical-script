@@ -95,7 +95,7 @@ Which APIs you can use depends on where the component renders. Rendered only on 
 | `queryClient.query` at startup | Avoid | Use, with `staleTime` set |
 
 - **`useSuspenseQuery`**: On a component rendered at build time or on the server, it causes an error. Unlike `useQuery`, it runs `queryFn` during that render, where there is no request to take and a relative URL such as `/api/home` cannot be requested. React reports the error and renders the component on the client instead.
-- **`queryClient.query` at startup**: On a component rendered at build time or on the server, it can cause a hydration mismatch. If the cache is filled before React hydrates, the first client render differs from the server HTML. A component rendered only on the client sends a second request when it mounts if the data is older than the hook's `staleTime`. The default for `useQuery` is 0.
+- **`queryClient.query` at startup**: On a component rendered at build time or on the server, it can cause a hydration mismatch. If the cache is filled before React hydrates, the first client render differs from the server HTML. A component rendered only on the client sends a second request when it mounts if the data is older than the hook's `staleTime`. The default for `useQuery` is 0. `queryClient.query` was added in TanStack Query 5.102. On earlier versions, use `prefetchQuery`.
 - **`useSuspenseQuery` on React 19**: React 19 can hold the content back for 300 ms after it shows a [`<Suspense>`](https://react.dev/reference/react/Suspense#caveats) fallback. A response that has already arrived can therefore appear later than it would with `useQuery`.
 
 ## SWR
