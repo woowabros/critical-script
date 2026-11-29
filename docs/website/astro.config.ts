@@ -72,12 +72,12 @@ export default defineConfig({
       markdown: {
         processedDirs: ['../en', '../ko'],
       },
-      // No search: the site is five pages per locale, and dropping it lets the
+      // No search: the site is six pages per locale, and dropping it lets the
       // documentation header and the benchmark page's bar hold the same content.
       pagefind: false,
       sidebar: [
         {
-          items: ['getting-started', 'design-philosophy', 'use-cases', 'caveats'],
+          items: ['getting-started', 'design-philosophy', 'use-cases', 'tanstack-query-and-swr', 'caveats'],
           label: 'Guide',
           translations: { ko: '가이드' },
         },

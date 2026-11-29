@@ -25,6 +25,8 @@ useEffect(() => {
 
 On major Baemin webview screens, this API prefetching pattern reduced LCP (Largest Contentful Paint) time by 30–40% compared with the previous implementation.
 
+To let a library take over the request instead of reading the response in `useEffect`, see [TanStack Query and SWR](./tanstack-query-and-swr.md).
+
 ## Preloading Resources Resolved at Runtime
 
 Take the LCP image URL from an API response and insert a `<link rel="preload">` right away:
