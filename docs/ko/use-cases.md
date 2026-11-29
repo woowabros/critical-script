@@ -26,6 +26,8 @@ useEffect(() => {
 
 배달의민족의 주요 웹뷰 화면에서는 이 API 프리페치 패턴을 적용해 기존 구현보다 LCP(Largest Contentful Paint)를 30~40% 단축했습니다.
 
+`useEffect`에서 응답을 읽는 대신 라이브러리가 요청을 이어받게 하려면 [TanStack Query와 SWR](./tanstack-query-and-swr.md)을 참고하세요.
+
 ## 런타임에 결정되는 리소스 프리로드
 
 API 응답으로 받은 LCP 이미지 URL을 사용해 `<link rel="preload">`를 동적으로 삽입할 수 있습니다.

@@ -2,7 +2,7 @@
 title: 주의사항 & 트러블슈팅
 description: 사용하기 전에 알아야 할 제약 사항과 자주 겪는 문제의 해결 방법을 정리합니다.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 ## 주의사항

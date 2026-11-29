@@ -2,7 +2,7 @@
 title: Caveats & Troubleshooting
 description: Things to watch out for, and answers to common problems.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 ## Caveats
